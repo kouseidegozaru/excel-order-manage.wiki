@@ -17,26 +17,22 @@
 
 ## 意味
 
-`User`
-    - 従業員
+`User` - 従業員
 
-`Product`
-    - 商品
+`Product` - 商品
 
-`Bumon`
-    - 部門
+`Bumon` - 部門
 
-`Qty`
-    - 数量
+`Qty` - 数量
 
-`Pieces`
-    - 入数
+`Pieces` - 入数
 
-`Match`
-    - 合わせ数
+`Match` - 合わせ数
 
-`Price`
-    - 単価
+`Price` - 単価
 
-`Amount`
-    - 仕入金額
+`Amount` - 仕入金額
+
+`order` - 発注
+
+`ordered` - 発注済み
