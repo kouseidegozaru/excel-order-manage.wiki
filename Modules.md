@@ -190,3 +190,99 @@ rangeで指定した範囲が一行または一列の場合に<br>
 
 # 発注確認.xlsx
 
+## DeleteDataFile.bas
+
+### DeleteDataFiles
+
+発注日が一か月前の発注データファイルを削除
+
+### DeleteOrderedDataFiles
+
+発注日が一か月前の発注済み商品コードデータファイルを削除
+
+## LoadOrderData.bas
+
+### Loads
+
+データのロード処理を一括で行う
+
+### LoadFileProperty
+
+シート`発注確認`の上部にあるファイル情報を表示する<br>
+項目は`担当者名``入力済フラグ``最終更新時間`の三つがある
+
+### LoadData
+
+シート`発注確認`に対象の部門と発注日の発注データを集計して表示する<br>
+<br>
+処理の流れ
+1. それぞれの担当者の発注データを集計せずに書き込む
+2. 書き込んだ発注データを`数量`と`仕入金額`以外をグループ化して集計する
+3. チェックボックスを追加する
+4. 条件付き書式を設定
+
+## OrderedData.bas
+
+発注済みとしてチェックされた商品コードに関する処理
+
+### SaveOrderedData
+
+発注済みとしてチェックされた商品コードを<br>
+発注済みの商品コードデータファイルに保存する
+
+### LoadOrderedData
+
+該当の部門と発注日の発注済みの商品コードデータファイルを読み込み<br>
+シート`発注確認`の商品コードに該当する場合は、チェックボックスにチェックを付ける
+
+## Share.bas
+
+発注入力.xlsxと同様
+
+### IndexToLetter
+
+発注入力.xlsxと同様
+
+### CheckDirectoryAccess
+
+発注入力.xlsxと同様
+
+### RemoveFirstRow
+
+発注入力.xlsxと同様
+
+### ArrayToCollection
+
+発注入力.xlsxと同様
+
+### RecordsetToCollection
+
+`ADODB.RecordSet`型の値を二次元のコレクションに変換する(ヘッダーは含めない)
+
+## Validations.bas
+
+発注入力.xlsxと同様
+
+### SetValidations
+
+発注入力.xlsxと同様
+
+### SetBumonCD
+
+発注入力.xlsxと同様
+
+### SetDate
+
+発注入力.xlsxと同様
+
+### CheckDirPermission
+
+発注入力.xlsxと同様
+
+### CheckExistsBumon
+
+発注入力.xlsxと同様
+
+### CheckDateFormat
+
+発注入力.xlsxと同様
