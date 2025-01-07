@@ -36,3 +36,5 @@
 `order` - 発注
 
 `ordered` - 発注済み
+
+`arrival` - 入荷日
